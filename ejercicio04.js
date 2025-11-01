@@ -1,8 +1,4 @@
 console.log("Ejercicio 04");
-//rea una función filtrarYTransformar(arr) que reciba un arreglo de números y:
-// Elimine los valores negativos
-// Eleve los restantes al cuadrado
-//Devuelva la suma total de esos cuadrados.
 function filtrarYTransformar(arr) {
     let positivos = arr.filter(num => num>0);
     let cuadrados = positivos.map(num => num*num);
